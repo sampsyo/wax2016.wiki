@@ -1,1 +1,1 @@
-Welcome to the wax2016 wiki!
+Welcome to the WAX 2016 wiki! Please add to the [[Discussion Topics]] page.
