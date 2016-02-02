@@ -10,4 +10,4 @@ Please add your topic suggestions here by editing this page. You can add a new b
 
 * What's the true scope of approximate computing? There is a lot of excitement about approximate computing, almost as if it is a magic bullet for all our problems with conventional computing systems. Has the field matured to the point that it is now time to place approximate computing into domains where it is truly a godsend? ---[Vijay Janapa Reddi](http://3nity.io/~vj)
 
-* Can we have an "Approximate Computing for Dummies" session, please? ---[Vijay Janapa Reddi](http://3nity.io/~vj)
+* Can we have an "Approximate Computing for Dummies" session? ---[Vijay Janapa Reddi](http://3nity.io/~vj)
